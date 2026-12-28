@@ -1,6 +1,6 @@
 {
-  "name": "",
-  "description": "",
+  "name": "EV-SLOT — Elektrikli Araç Şarj Rezervasyonu",
+  "description": "Ortak şarj noktalarında zaman çakışmalarını önleyen, bekleme listesi ve filo yönetimi sunan EV şarj rezervasyon prototipi.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
